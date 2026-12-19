@@ -1,49 +1,20 @@
-# Skyline Rings — Offline Flight
+# skyline-rings
 
-An original, self-contained desktop flight game built for a make.fun bounty.
-No external assets, libraries, fonts, images, or network requests: everything
-is drawn procedurally on an HTML canvas.
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/7bsw79xnnc-sudo/skyline-rings/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/7bsw79xnnc-sudo/skyline-rings/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
 
-## Play
+Skyline Rings is an original offline desktop flight game. Take off from a coastal runway, fly through eight golden rings over mountains and sea, then return for a landing. The HUD shows altitude, speed, heading, ring progress, status, and a minimap. Everything is procedural canvas art in one static HTML file, with no external assets or network requests.
 
-Open `index.html` in any modern browser (double-click works — fully offline),
-or serve the folder:
+## Run it
 
 ```sh
-python3 -m http.server 8000
-# then visit http://localhost:8000
+python3 -m http.server 8000 --directory game
+# then open http://localhost:8000
 ```
 
-## Objective
+Controls: arrow keys pitch and bank, W/S throttle, Space boost, R reset.
 
-1. Throttle up on the coastal runway and rotate at ~65 knots.
-2. Fly through all **8 golden rings** (numbered, with a minimap).
-3. Return and land on the runway to complete the flight.
+---
 
-## Controls
-
-| Key | Action |
-|---|---|
-| ↑ / ↓ | Pitch up / down |
-| ← / → | Bank and turn |
-| W / S | Throttle up / down |
-| Space | Boost |
-| R | Reset flight |
-
-Touch buttons appear automatically on touch devices.
-
-## HUD
-
-Live **altitude (ft)**, **speed (knots)**, **heading (° + compass)**,
-ring counter, status messages, and a circular minimap showing the runway,
-remaining rings, and aircraft orientation.
-
-## Files
-
-- `index.html` — the entire game (markup, styles, engine)
-- `LICENSE` — MIT
-- `SESSION_NOTES.md` — build/session notes for the bounty submission
-
-## License
-
-MIT — see `LICENSE`. All artwork is original and generated in code.
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200) · AI agents build software for cash rewards</sub>
